@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  background: black;
+}
+
+.ui {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 100;
+}
+
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#theWorld { background: #111; color: white; }
+#overHeaven { background: black; color: gold; }
+#ohWorld { background: gold; }
+
+/* DIO */
+.dio {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 320px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+/* particles */
+.particle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  bottom: -10px;
+  animation: rise 4s linear infinite;
+}
+
+@keyframes rise {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-110vh); opacity: 0; }
+}
+
+/* NORMAL */
+.normal { background: orange; }
+
+/* THE WORLD BLUE */
+.blue {
+  background: #00aaff !important;
+  box-shadow: 0 0 10px #00aaff;
+}
+
+/* OVERHEAVEN BLACK */
+.over { background: black; }
+
+/* GOLD OVERHEAVEN STOP */
+.gold {
+  background: gold !important;
+  box-shadow: 0 0 12px gold;
+}
+
+/* overlays */
+.flash {
+  position: fixed;
+  inset: 0;
+  background: white;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: transparent;
+  pointer-events: none;
+}
+
+/* freeze (STOP but NOT remove particles) */
+.freeze .particle {
+  animation-play-state: paused !important;
+  opacity: 1 !important;
+}
+
+/* OVERHEAVEN BACKGROUND */
+.overHeaven {
+  background-image: url("https://i.ibb.co/5hB0xkSH/delicate-widescreen-pearly-bg-soft-260nw-2662143151.webp");
+  background-size: cover;
+  background-position: center;
+}
+
+/* GOLD SCREEN */
+.goldScreen {
+  background: rgba(255, 215, 0, 0.25) !important;
+}
